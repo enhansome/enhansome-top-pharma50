@@ -16,10 +16,10 @@
             "language": "HTML",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T18:23:47Z",
-            "open_issues": 137,
+            "open_issues": 138,
             "owner": "rdkit",
             "repo": "rdkit",
-            "stars": 3708,
+            "stars": 3709,
             "topics": [
               "c-plus-plus",
               "cheminformatics",
@@ -45,7 +45,7 @@
             "open_issues": 0,
             "owner": "AstraZeneca",
             "repo": "awesome-explainable-graph-reasoning",
-            "stars": 1993,
+            "stars": 1994,
             "topics": [
               "awesome-list",
               "deep-learning",
@@ -112,10 +112,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-04-13T08:06:57Z",
-            "open_issues": 12,
+            "open_issues": 13,
             "owner": "MolecularAI",
             "repo": "aizynthfinder",
-            "stars": 923,
+            "stars": 924,
             "topics": [
               "astrazeneca",
               "chemical-reactions",
@@ -412,7 +412,7 @@
             "id": 33651263,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-08-23T07:22:54Z",
+            "last_commit": "2026-11-27T23:08:59Z",
             "open_issues": 7,
             "owner": "bioinform",
             "repo": "somaticseq",
@@ -1127,7 +1127,7 @@
             "open_issues": 0,
             "owner": "AstraZeneca",
             "repo": "awesome-drug-pair-scoring",
-            "stars": 102,
+            "stars": 101,
             "topics": [
               "chemistry",
               "ddi",
@@ -1505,7 +1505,7 @@
             "open_issues": 34,
             "owner": "AstraZeneca",
             "repo": "KAZU",
-            "stars": 92,
+            "stars": 91,
             "topics": [
               "biomedical-text-mining",
               "natural-language-processing",
@@ -2852,8 +2852,8 @@
             "id": 317351444,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-10-01T22:42:46Z",
-            "open_issues": 12,
+            "last_commit": "2026-11-28T18:02:42Z",
+            "open_issues": 2,
             "owner": "Novartis",
             "repo": "pisces",
             "stars": 31,
@@ -3452,7 +3452,7 @@
             "id": 561597397,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T03:35:06Z",
+            "last_commit": "2026-11-28T17:19:09Z",
             "open_issues": 28,
             "owner": "insightsengineering",
             "repo": "teal.gallery",
@@ -3672,7 +3672,7 @@
             "open_issues": 2,
             "owner": "pharmaverse",
             "repo": "rlistings",
-            "stars": 29,
+            "stars": 30,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:44.591Z"
@@ -4288,7 +4288,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T22:49:46.606Z",
+    "last_updated": "2026-11-28T21:49:36.047Z",
     "original_repository_info": {
       "archived": false,
       "description": "Top open source software from the top 50 pharmaceutical companies",
