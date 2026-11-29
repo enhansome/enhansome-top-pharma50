@@ -16,10 +16,10 @@
             "language": "HTML",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-27T18:23:47Z",
-            "open_issues": 138,
+            "open_issues": 140,
             "owner": "rdkit",
             "repo": "rdkit",
-            "stars": 3709,
+            "stars": 3710,
             "topics": [
               "c-plus-plus",
               "cheminformatics",
@@ -287,7 +287,7 @@
             "open_issues": 2,
             "owner": "MolecularAI",
             "repo": "REINVENT4",
-            "stars": 915,
+            "stars": 916,
             "topics": [
               "ai",
               "astrazeneca",
@@ -693,7 +693,7 @@
             "open_issues": 1,
             "owner": "AstraZeneca",
             "repo": "awesome-shapley-value",
-            "stars": 157,
+            "stars": 156,
             "topics": [
               "artificial-intelligence",
               "data-science",
@@ -1005,7 +1005,7 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-23T23:27:24Z",
-            "open_issues": 24,
+            "open_issues": 25,
             "owner": "Genentech",
             "repo": "gReLU",
             "stars": 367,
@@ -2391,7 +2391,7 @@
             "open_issues": 3,
             "owner": "Novartis",
             "repo": "ontobrowser",
-            "stars": 49,
+            "stars": 50,
             "topics": []
           },
           "first_seen": "2026-08-28T23:36:44.591Z"
@@ -2852,7 +2852,7 @@
             "id": 317351444,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T18:02:42Z",
+            "last_commit": "2026-11-29T10:43:27Z",
             "open_issues": 2,
             "owner": "Novartis",
             "repo": "pisces",
@@ -3452,7 +3452,7 @@
             "id": 561597397,
             "language": "R",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T17:19:09Z",
+            "last_commit": "2026-11-29T03:44:38Z",
             "open_issues": 28,
             "owner": "insightsengineering",
             "repo": "teal.gallery",
@@ -4288,7 +4288,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T21:49:36.047Z",
+    "last_updated": "2026-11-29T21:52:27.565Z",
     "original_repository_info": {
       "archived": false,
       "description": "Top open source software from the top 50 pharmaceutical companies",
